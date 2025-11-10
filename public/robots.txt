@@ -1,0 +1,10 @@
+# Allow all user agents
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://sarahmartinez.com/sitemap.xml
+
+# Disallow private pages
+Disallow: /api/
+Disallow: /admin/
