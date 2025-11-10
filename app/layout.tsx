@@ -18,6 +18,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://sarahmartinez.com'),
   title: 'Dr. Sarah Martinez - Licensed Clinical Psychologist | Therapy & Counseling',
   description:
     'Compassionate, evidence-based therapy for anxiety, depression, trauma, and relationship challenges. Book a session with Dr. Sarah Martinez, Licensed Clinical Psychologist.',
